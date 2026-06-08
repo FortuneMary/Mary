@@ -1,2 +1,3 @@
 # Mary
-An Economists and Data analyst
+Data analysis assignment
+Prompt generation and stakeholder breif
